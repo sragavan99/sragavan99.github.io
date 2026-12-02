@@ -20,7 +20,7 @@ Email: first initial last name at mit dot edu
 
 <br/>
 ## Recent News
-- _December 2026:_ [Prabhanjan Ananth](https://sites.google.com/site/prabhanjanva/home), [Amit Sahai](https://web.cs.ucla.edu/~sahai/), and my paper on unconditional unclonable encryption has been accepted as a short plenary talk at QIP 2027.
+- _December 2026:_ Our paper (with [Prabhanjan Ananth](https://sites.google.com/site/prabhanjanva/home), [Amit Sahai](https://web.cs.ucla.edu/~sahai/)) on unconditional unclonable encryption will be a short plenary talk at QIP 2027.
 - _November 2026:_ [Alexandra Henzinger](https://people.csail.mit.edu/ahenz/) and I uploaded a [manuscript](https://arxiv.org/abs/2611.11859) constructing doubly-efficient multi-server private information retrieval with extremely low storage (just $n+1$ bits per server). Our protocols leverage a new connection between PIR and root-counting bounds for modular forms.
 - _October 2026:_ I gave a talk at the BU Security Seminar on constructions and applications of decoding polynomials.
 - _October 2026:_ [Noah Shutty](https://research.google/people/noahshutty/) and I uploaded a [manuscript](https://arxiv.org/abs/2610.00502) designing quantum algorithms for variants of optimal polynomial intersection that work with Reed–Muller codes and with global nonlinear constraints.
