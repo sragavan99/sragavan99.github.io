@@ -20,6 +20,7 @@ Email: first initial last name at mit dot edu
 
 <br/>
 ## Recent News
+- _December 2026:_ I posted a [manuscript](https://hexagonmath.org/2612.01006) giving a two-server private information retrieval scheme with communication $(\log n)^{O(\log\log n)}$, improving the $2^{O(\sqrt{\log n \log\log n})}$ bound of Dvir and Gopi, as well as a doubly-efficient variant. These results were found, proved, and written up with extensive use of AI models (see the paper's provenance statement). The main theorem and nearly every other result are [formalised in Lean](https://github.com/sragavan99/design-pir-quasipolylog), and I am checking the paper in full over the coming months.
 - _December 2026:_ Our paper (with [Prabhanjan Ananth](https://sites.google.com/site/prabhanjanva/home) and [Amit Sahai](https://web.cs.ucla.edu/~sahai/)) on unconditional unclonable encryption will be a short plenary talk at QIP 2027.
 - _November 2026:_ [Alexandra Henzinger](https://people.csail.mit.edu/ahenz/) and I uploaded a [manuscript](https://arxiv.org/abs/2611.11859) constructing doubly-efficient multi-server private information retrieval with extremely low storage (just $n+1$ bits per server). Our protocols leverage a new connection between PIR and root-counting bounds for modular forms.
 - _October 2026:_ I gave a talk at the BU Security Seminar on constructions and applications of decoding polynomials.
@@ -97,6 +98,10 @@ NAACL Student Research Workshop, 2021<br/>
 
 <br/>
 # Manuscripts
+
+**Doubly-Efficient 2-Server PIR with Quasi-Polylogarithmic Communication** [[Hexagon]](https://hexagonmath.org/2612.01006) [[Lean]](https://github.com/sragavan99/design-pir-quasipolylog)<br/>
+**SR**<br/>
+Extensive AI contribution; see the paper's provenance statement<br/>
 
 **Doubly-Efficient Private Information Retrieval from Modular Forms** [[arXiv]](https://arxiv.org/abs/2611.11859) [[ePrint]](https://eprint.iacr.org/2026/2836)<br/>
 [Alexandra Henzinger](https://people.csail.mit.edu/ahenz/) and **SR**<br/>
